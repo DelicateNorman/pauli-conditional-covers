@@ -1,0 +1,14 @@
+$ python3 -B constant.py
+endpoint 392155363/100000000 both signs 1 K^2 expression 156862145200000000/242216901329661769
+endpoint 98038841/25000000 both signs -1 K^2 expression 9803884100000000/15138556394623281
+38720 exact comparisons
+
+$ python3 -B pivot_check.py
+24 states; commuting terms, negative signed updates, failures without divisor [22481, 4730, 819]
+
+$ python3 -B seed_check.py
+square sum 2.2233308800937444 max commuting size 2; uniform antipodal pairs suffice
+
+$ python3 -B words.py
+frames, assignments, repeated complementary incidence, both words full 3780 31374 6156 6156
+distinct pair-pattern/input tests 360 ; rowwise instead of shared sampling can keep both in full-support cases
