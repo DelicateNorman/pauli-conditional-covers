@@ -1,0 +1,15 @@
+python3 -B dense.py
+1 [] [] False False K [1] active [0] positive 2 imag 0 matched pairs 1 anti 0 no signs 0 linear misses 0
+2 [3] [] False False K [4, 4] active [6, 6] positive 13 imag 24 matched pairs 12 anti 36 no signs 12 linear misses 12
+3 [] [7] False False K [4, 4, 4] active [6, 6, 6] positive 29 imag 0 matched pairs 28 anti 168 no signs 0 linear misses 28
+3 [3, 5] [7] False False K [4, 4, 4] active [6, 6, 6] positive 26 imag 48 matched pairs 61 anti 144 no signs 48 linear misses 24
+4 [3, 12] [7, 14] False False K [4, 16, 16, 4] active [6, 30, 30, 6] positive 169 imag 1200 matched pairs 168 anti 6984 no signs 600 linear misses 168
+4 [3, 12] [7, 14] True False K [1, 16, 16, 4] active [0, 28, 28, 6] positive 58 imag 96 matched pairs 141 anti 672 no signs 96 linear misses 56
+4 [3, 6] [11] False True K [16, 16, 4, 4] active [30, 30, 6, 6] positive 157 imag 1056 matched pairs 156 anti 6000 no signs 528 linear misses 156
+4 [9] [13] True True K [4, 4, 4, 4] active [4, 4, 4, 4] positive 16 imag 0 matched pairs 120 anti 0 no signs 0 linear misses 0
+
+python3 -B flags.py
+n 1 pairs 1 agree 1 nontrivial overlap 0 bad with different orders 0
+n 2 pairs 28 agree 12 nontrivial overlap 3 bad with different orders 0
+n 3 pairs 2016 agree 216 nontrivial overlap 91 bad with different orders 36
+n 4 pairs 523776 agree 7032 nontrivial overlap 3555 bad with different orders 4069
